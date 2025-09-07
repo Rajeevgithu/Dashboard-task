@@ -1,0 +1,102 @@
+{
+  "categories": [
+    {
+      "id": "csmp-executive",
+      "name": "CNAAP Dashboard",
+      "widgets": [
+        {
+          "id": "cloud-accounts",
+          "name": "Cloud Accounts",
+          "text": "2 Total accounts with connected and not connected status",
+          "type": "donut-chart",
+          "data": {
+            "total": 2,
+            "segments": [
+              { "label": "Connected", "value": 2, "color": "#1E40AF" },
+              { "label": "Not Connected", "value": 2, "color": "#E5E7EB" }
+            ]
+          }
+        },
+        {
+          "id": "cloud-account-risk",
+          "name": "Cloud Account Risk Assessment",
+          "text": "9659 Total assessments with risk status breakdown",
+          "type": "donut-chart",
+          "data": {
+            "total": 9659,
+            "segments": [
+              { "label": "Failed", "value": 1689, "color": "#DC2626" },
+              { "label": "Warning", "value": 681, "color": "#D97706" },
+              { "label": "Not Available", "value": 36, "color": "#6B7280" },
+              { "label": "Passed", "value": 7253, "color": "#059669" }
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "cwpp-dashboard",
+      "name": "CWPP Dashboard",
+      "widgets": [
+        {
+          "id": "namespace-alerts",
+          "name": "Top 5 Namespace Specific Alerts",
+          "text": "No Graph data available!",
+          "type": "placeholder",
+          "data": {
+            "message": "No Graph data available!",
+            "icon": "chart"
+          }
+        },
+        {
+          "id": "workload-alerts",
+          "name": "Workload Alerts",
+          "text": "No Graph data available!",
+          "type": "placeholder",
+          "data": {
+            "message": "No Graph data available!",
+            "icon": "chart"
+          }
+        }
+      ]
+    },
+    {
+      "id": "registry-scan",
+      "name": "Registry Scan",
+      "widgets": [
+        {
+          "id": "image-risk-assessment",
+          "name": "Image Risk Assessment",
+          "text": "1470 Total Vulnerabilities by severity level",
+          "type": "horizontal-bar",
+          "data": {
+            "total": 1470,
+            "segments": [
+              { "label": "Critical", "value": 9, "color": "#7C2D12" },
+              { "label": "High", "value": 150, "color": "#DC2626" },
+              { "label": "Medium", "value": 300, "color": "#D97706" },
+              { "label": "Low", "value": 1011, "color": "#CA8A04" },
+              { "label": "Informational", "value": 0, "color": "#9CA3AF" }
+            ]
+          }
+        },
+        {
+          "id": "image-security-issues",
+          "name": "Image Security Issues",
+          "text": "2 Total Images with security issue breakdown",
+          "type": "horizontal-bar",
+          "data": {
+            "total": 2,
+            "segments": [
+              { "label": "Critical", "value": 2, "color": "#7C2D12" },
+              { "label": "High", "value": 2, "color": "#DC2626" },
+              { "label": "Medium", "value": 0, "color": "#D97706" },
+              { "label": "Low", "value": 0, "color": "#CA8A04" },
+              { "label": "Informational", "value": 0, "color": "#9CA3AF" }
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
